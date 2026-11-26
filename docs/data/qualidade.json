@@ -1,0 +1,162 @@
+{
+ "total": 26,
+ "falhas": 0,
+ "checagens": [
+  {
+   "serie": "selic_meta",
+   "teste": "tem_dados",
+   "ok": true,
+   "detalhe": "5444 observações"
+  },
+  {
+   "serie": "selic_meta",
+   "teste": "faixa_plausivel",
+   "ok": true,
+   "detalhe": "0 valores fora de [1, 30]"
+  },
+  {
+   "serie": "selic_meta",
+   "teste": "atualizada",
+   "ok": true,
+   "detalhe": "último dado em 2026-11-26 (0 dias; limite 10)"
+  },
+  {
+   "serie": "dolar_venda",
+   "teste": "tem_dados",
+   "ok": true,
+   "detalhe": "3741 observações"
+  },
+  {
+   "serie": "dolar_venda",
+   "teste": "faixa_plausivel",
+   "ok": true,
+   "detalhe": "0 valores fora de [1, 10]"
+  },
+  {
+   "serie": "dolar_venda",
+   "teste": "atualizada",
+   "ok": true,
+   "detalhe": "último dado em 2026-11-25 (1 dias; limite 10)"
+  },
+  {
+   "serie": "ipca_mensal",
+   "teste": "tem_dados",
+   "ok": true,
+   "detalhe": "178 observações"
+  },
+  {
+   "serie": "ipca_mensal",
+   "teste": "faixa_plausivel",
+   "ok": true,
+   "detalhe": "0 valores fora de [-2, 5]"
+  },
+  {
+   "serie": "ipca_mensal",
+   "teste": "atualizada",
+   "ok": true,
+   "detalhe": "último dado em 2026-10-01 (56 dias; limite 75)"
+  },
+  {
+   "serie": "ipca_mensal",
+   "teste": "sem_meses_faltando",
+   "ok": true,
+   "detalhe": "0 lacunas"
+  },
+  {
+   "serie": "ipca_12m",
+   "teste": "tem_dados",
+   "ok": true,
+   "detalhe": "178 observações"
+  },
+  {
+   "serie": "ipca_12m",
+   "teste": "faixa_plausivel",
+   "ok": true,
+   "detalhe": "0 valores fora de [-3, 20]"
+  },
+  {
+   "serie": "ipca_12m",
+   "teste": "atualizada",
+   "ok": true,
+   "detalhe": "último dado em 2026-10-01 (56 dias; limite 75)"
+  },
+  {
+   "serie": "ipca_12m",
+   "teste": "sem_meses_faltando",
+   "ok": true,
+   "detalhe": "0 lacunas"
+  },
+  {
+   "serie": "igpm_mensal",
+   "teste": "tem_dados",
+   "ok": true,
+   "detalhe": "178 observações"
+  },
+  {
+   "serie": "igpm_mensal",
+   "teste": "faixa_plausivel",
+   "ok": true,
+   "detalhe": "0 valores fora de [-5, 10]"
+  },
+  {
+   "serie": "igpm_mensal",
+   "teste": "atualizada",
+   "ok": true,
+   "detalhe": "último dado em 2026-10-01 (56 dias; limite 75)"
+  },
+  {
+   "serie": "igpm_mensal",
+   "teste": "sem_meses_faltando",
+   "ok": true,
+   "detalhe": "0 lacunas"
+  },
+  {
+   "serie": "desocupacao",
+   "teste": "tem_dados",
+   "ok": true,
+   "detalhe": "175 observações"
+  },
+  {
+   "serie": "desocupacao",
+   "teste": "faixa_plausivel",
+   "ok": true,
+   "detalhe": "0 valores fora de [2, 20]"
+  },
+  {
+   "serie": "desocupacao",
+   "teste": "atualizada",
+   "ok": true,
+   "detalhe": "último dado em 2026-09-01 (86 dias; limite 120)"
+  },
+  {
+   "serie": "desocupacao",
+   "teste": "sem_meses_faltando",
+   "ok": true,
+   "detalhe": "0 lacunas"
+  },
+  {
+   "serie": "ibc_br",
+   "teste": "tem_dados",
+   "ok": true,
+   "detalhe": "177 observações"
+  },
+  {
+   "serie": "ibc_br",
+   "teste": "faixa_plausivel",
+   "ok": true,
+   "detalhe": "0 valores fora de [50, 200]"
+  },
+  {
+   "serie": "ibc_br",
+   "teste": "atualizada",
+   "ok": true,
+   "detalhe": "último dado em 2026-09-01 (86 dias; limite 120)"
+  },
+  {
+   "serie": "ibc_br",
+   "teste": "sem_meses_faltando",
+   "ok": true,
+   "detalhe": "0 lacunas"
+  }
+ ]
+}
