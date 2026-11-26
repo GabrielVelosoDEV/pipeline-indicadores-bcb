@@ -64,10 +64,10 @@ Para incluir uma série nova basta adicionar uma linha em [`config.py`](src/bcb_
 
 ## Testes
 
-11 testes com `pytest` usando uma **API falsa** que simula o SGS, sem acessar a internet:
+12 testes com `pytest` usando uma **API falsa** que simula o SGS, sem acessar a internet:
 
 - divisão de períodos em janelas de até 10 anos;
-- formato real da resposta da API (amostra capturada em `tests/fixtures`);
+- formato real da resposta da API (amostra capturada em `tests/fixtures`) e retentativa quando ela responde algo que não é JSON;
 - upsert idempotente e aplicação de revisões;
 - pipeline completo do início ao fim, cálculo do juro real e corte de datas futuras;
 - modo incremental buscando só o período recente;

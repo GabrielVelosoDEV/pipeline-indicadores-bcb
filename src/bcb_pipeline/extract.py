@@ -1,4 +1,4 @@
-"""Extração da API do SGS com janelas de datas, retentativas e modo incremental."""
+"""Extração da API do SGS com janelas de datas, retentativas, pausa entre chamadas e modo incremental."""
 from __future__ import annotations
 
 import json
@@ -18,25 +18,46 @@ URL = ("https://api.bcb.gov.br/dados/serie/bcdata.sgs.{codigo}/dados"
 
 Fetcher = Callable[[str], list[dict]]
 
+PAUSA_ENTRE_CHAMADAS = 1.5   # segundos; evita o limite de requisições da API
 
-def http_get_json(url: str, tentativas: int = 4, espera: float = 2.0) -> list[dict]:
-    """GET com retentativa exponencial. Retorna lista vazia quando a janela não tem dados (404)."""
+
+class RespostaInvalida(Exception):
+    """A API respondeu 200, mas com um corpo que não é JSON (ex.: página de erro ou limite de requisições)."""
+
+
+def http_get_json(url: str, tentativas: int = 5, espera: float = 3.0) -> list[dict]:
+    """GET com retentativa exponencial.
+
+    Trata como falha temporária: HTTP 429/5xx, erros de rede e respostas que não são JSON.
+    Retorna lista vazia quando a janela não tem dados (404).
+    """
     req = urllib.request.Request(url, headers={"User-Agent": "pipeline-indicadores-bcb/1.0",
                                                "Accept": "application/json"})
     for i in range(1, tentativas + 1):
         try:
             with urllib.request.urlopen(req, timeout=60) as resp:
-                corpo = resp.read().decode("utf-8")
-                return json.loads(corpo) if corpo.strip() else []
+                corpo = resp.read().decode("utf-8", errors="replace")
+            if not corpo.strip():
+                return []
+            try:
+                return json.loads(corpo)
+            except json.JSONDecodeError as e:
+                raise RespostaInvalida(corpo[:200].replace("\n", " ")) from e
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return []
             if i == tentativas or e.code not in (429, 500, 502, 503, 504):
                 raise
-        except (urllib.error.URLError, TimeoutError):
+            motivo = f"HTTP {e.code}"
+        except RespostaInvalida as e:
             if i == tentativas:
                 raise
-        log.warning("falha em %s (tentativa %d/%d), aguardando %.0fs", url, i, tentativas, espera)
+            motivo = f"resposta não-JSON: {e}"
+        except (urllib.error.URLError, TimeoutError) as e:
+            if i == tentativas:
+                raise
+            motivo = str(e)
+        log.warning("tentativa %d/%d falhou (%s); nova tentativa em %.0fs", i, tentativas, motivo, espera)
         time.sleep(espera)
         espera *= 2
     return []
@@ -61,6 +82,7 @@ def extrair_serie(serie: Serie, inicio: date, fim: date, fetch: Fetcher = http_g
     for ini, fim_j in janelas(inicio, fim, anos):
         url = URL.format(codigo=serie.codigo, ini=ini.strftime("%d/%m/%Y"), fim=fim_j.strftime("%d/%m/%Y"))
         dados = fetch(url)
+        time.sleep(PAUSA_ENTRE_CHAMADAS if fetch is http_get_json else 0)
         log.info("%-12s %s a %s: %d registros", serie.nome, ini, fim_j, len(dados))
         registros.extend({"codigo": serie.codigo, "data": d["data"], "valor": d["valor"]} for d in dados)
     return registros

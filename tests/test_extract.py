@@ -31,3 +31,18 @@ def test_formato_real_da_api_e_carregado():
     con = conectar()
     upsert(con, regs)
     assert con.execute("SELECT data, valor FROM raw_observacoes ORDER BY data").fetchall()[0] == ("2026-11-23", "5.9708")
+
+
+def test_resposta_nao_json_e_tratada_como_falha_temporaria(monkeypatch):
+    """A API às vezes responde 200 com HTML; o cliente deve tentar de novo."""
+    respostas = iter([b"<html>Limite de requisicoes</html>", b'[{"data":"25/11/2026","valor":"5.8825"}]'])
+
+    class Resp:
+        def __init__(self, corpo): self.corpo = corpo
+        def read(self): return self.corpo
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+
+    monkeypatch.setattr(extract.urllib.request, "urlopen", lambda req, timeout: Resp(next(respostas)))
+    monkeypatch.setattr(extract.time, "sleep", lambda s: None)
+    assert extract.http_get_json("https://exemplo") == [{"data": "25/11/2026", "valor": "5.8825"}]
