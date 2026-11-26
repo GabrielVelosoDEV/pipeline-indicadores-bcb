@@ -1,0 +1,13 @@
+[project]
+name = "pipeline-indicadores-bcb"
+version = "1.0.0"
+description = "Pipeline ETL de indicadores econômicos do Banco Central (SGS) com SQLite, testes de qualidade e GitHub Actions"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
