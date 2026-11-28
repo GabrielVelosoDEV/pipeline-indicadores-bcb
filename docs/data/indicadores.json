@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-27T04:18:56+00:00",
+ "atualizado_em": "2026-11-28T03:57:49+00:00",
  "ultimos": [
   {
    "codigo": 1,
@@ -7,11 +7,11 @@
    "descricao": "Dólar comercial (venda), PTAX livre",
    "unidade": "R$/US$",
    "periodicidade": "diaria",
-   "data_ultimo": "2026-11-26",
-   "valor_ultimo": 5.7446,
-   "data_anterior": "2026-11-25",
-   "valor_anterior": 5.8825,
-   "variacao": -0.1379
+   "data_ultimo": "2026-11-27",
+   "valor_ultimo": 5.543,
+   "data_anterior": "2026-11-26",
+   "valor_anterior": 5.7446,
+   "variacao": -0.2016
   },
   {
    "codigo": 189,
@@ -19,11 +19,11 @@
    "descricao": "IGP-M, variação mensal",
    "unidade": "%",
    "periodicidade": "mensal",
-   "data_ultimo": "2026-10-01",
-   "valor_ultimo": 1.47,
-   "data_anterior": "2026-09-01",
-   "valor_anterior": 1.57,
-   "variacao": -0.1
+   "data_ultimo": "2026-11-01",
+   "valor_ultimo": 1.24,
+   "data_anterior": "2026-10-01",
+   "valor_anterior": 1.47,
+   "variacao": -0.23
   },
   {
    "codigo": 432,
@@ -31,9 +31,9 @@
    "descricao": "Meta da taxa Selic definida pelo Copom",
    "unidade": "% a.a.",
    "periodicidade": "diaria",
-   "data_ultimo": "2026-11-27",
+   "data_ultimo": "2026-11-28",
    "valor_ultimo": 13.75,
-   "data_anterior": "2026-11-26",
+   "data_anterior": "2026-11-27",
    "valor_anterior": 13.75,
    "variacao": 0.0
   },
@@ -79,10 +79,10 @@
    "descricao": "Taxa de desocupação (PNAD Contínua)",
    "unidade": "%",
    "periodicidade": "mensal",
-   "data_ultimo": "2026-09-01",
-   "valor_ultimo": 5.2,
-   "data_anterior": "2026-08-01",
-   "valor_anterior": 5.3,
+   "data_ultimo": "2026-10-01",
+   "valor_ultimo": 5.1,
+   "data_anterior": "2026-09-01",
+   "valor_anterior": 5.2,
    "variacao": -0.1
   }
  ],
@@ -2573,7 +2573,7 @@
    "ipca_mensal": 0.14,
    "ipca_12m": 4.63,
    "igpm_mensal": 1.47,
-   "desocupacao": null,
+   "desocupacao": 5.1,
    "ibc_br": null,
    "juro_real_ex_post": 8.72,
    "dolar_var_12m": -4.76,
@@ -2582,15 +2582,15 @@
   {
    "mes": "2026-11",
    "selic_meta": 13.75,
-   "dolar_medio": 5.6783,
-   "dolar_fim": 5.7446,
+   "dolar_medio": 5.6708,
+   "dolar_fim": 5.543,
    "ipca_mensal": null,
    "ipca_12m": null,
-   "igpm_mensal": null,
+   "igpm_mensal": 1.24,
    "desocupacao": null,
    "ibc_br": null,
    "juro_real_ex_post": null,
-   "dolar_var_12m": 6.32,
+   "dolar_var_12m": 6.18,
    "ibc_br_var_12m": null
   }
  ],
