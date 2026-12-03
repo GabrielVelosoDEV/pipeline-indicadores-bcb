@@ -6,7 +6,7 @@
    "serie": "selic_meta",
    "teste": "tem_dados",
    "ok": true,
-   "detalhe": "5450 observações"
+   "detalhe": "5451 observações"
   },
   {
    "serie": "selic_meta",
@@ -18,13 +18,13 @@
    "serie": "selic_meta",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-12-02 (0 dias; limite 10)"
+   "detalhe": "último dado em 2026-12-03 (0 dias; limite 10)"
   },
   {
    "serie": "dolar_venda",
    "teste": "tem_dados",
    "ok": true,
-   "detalhe": "3746 observações"
+   "detalhe": "3747 observações"
   },
   {
    "serie": "dolar_venda",
@@ -36,7 +36,7 @@
    "serie": "dolar_venda",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-12-02 (0 dias; limite 10)"
+   "detalhe": "último dado em 2026-12-03 (0 dias; limite 10)"
   },
   {
    "serie": "ipca_mensal",
@@ -54,7 +54,7 @@
    "serie": "ipca_mensal",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-10-01 (62 dias; limite 75)"
+   "detalhe": "último dado em 2026-10-01 (63 dias; limite 75)"
   },
   {
    "serie": "ipca_mensal",
@@ -78,7 +78,7 @@
    "serie": "ipca_12m",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-10-01 (62 dias; limite 75)"
+   "detalhe": "último dado em 2026-10-01 (63 dias; limite 75)"
   },
   {
    "serie": "ipca_12m",
@@ -102,7 +102,7 @@
    "serie": "igpm_mensal",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-11-01 (31 dias; limite 75)"
+   "detalhe": "último dado em 2026-11-01 (32 dias; limite 75)"
   },
   {
    "serie": "igpm_mensal",
@@ -126,7 +126,7 @@
    "serie": "desocupacao",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-10-01 (62 dias; limite 120)"
+   "detalhe": "último dado em 2026-10-01 (63 dias; limite 120)"
   },
   {
    "serie": "desocupacao",
@@ -150,7 +150,7 @@
    "serie": "ibc_br",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-09-01 (92 dias; limite 120)"
+   "detalhe": "último dado em 2026-09-01 (93 dias; limite 120)"
   },
   {
    "serie": "ibc_br",
