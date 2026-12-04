@@ -6,7 +6,7 @@
    "serie": "selic_meta",
    "teste": "tem_dados",
    "ok": true,
-   "detalhe": "5451 observações"
+   "detalhe": "5452 observações"
   },
   {
    "serie": "selic_meta",
@@ -18,7 +18,7 @@
    "serie": "selic_meta",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-12-03 (0 dias; limite 10)"
+   "detalhe": "último dado em 2026-12-04 (0 dias; limite 10)"
   },
   {
    "serie": "dolar_venda",
@@ -36,7 +36,7 @@
    "serie": "dolar_venda",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-12-03 (0 dias; limite 10)"
+   "detalhe": "último dado em 2026-12-03 (1 dias; limite 10)"
   },
   {
    "serie": "ipca_mensal",
@@ -54,7 +54,7 @@
    "serie": "ipca_mensal",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-10-01 (63 dias; limite 75)"
+   "detalhe": "último dado em 2026-10-01 (64 dias; limite 75)"
   },
   {
    "serie": "ipca_mensal",
@@ -78,7 +78,7 @@
    "serie": "ipca_12m",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-10-01 (63 dias; limite 75)"
+   "detalhe": "último dado em 2026-10-01 (64 dias; limite 75)"
   },
   {
    "serie": "ipca_12m",
@@ -102,7 +102,7 @@
    "serie": "igpm_mensal",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-11-01 (32 dias; limite 75)"
+   "detalhe": "último dado em 2026-11-01 (33 dias; limite 75)"
   },
   {
    "serie": "igpm_mensal",
@@ -126,7 +126,7 @@
    "serie": "desocupacao",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-10-01 (63 dias; limite 120)"
+   "detalhe": "último dado em 2026-10-01 (64 dias; limite 120)"
   },
   {
    "serie": "desocupacao",
@@ -150,7 +150,7 @@
    "serie": "ibc_br",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-09-01 (93 dias; limite 120)"
+   "detalhe": "último dado em 2026-09-01 (94 dias; limite 120)"
   },
   {
    "serie": "ibc_br",

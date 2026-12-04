@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03T21:36:09+00:00",
+ "atualizado_em": "2026-12-04T11:05:38+00:00",
  "ultimos": [
   {
    "codigo": 1,
@@ -31,9 +31,9 @@
    "descricao": "Meta da taxa Selic definida pelo Copom",
    "unidade": "% a.a.",
    "periodicidade": "diaria",
-   "data_ultimo": "2026-12-03",
+   "data_ultimo": "2026-12-04",
    "valor_ultimo": 13.75,
-   "data_anterior": "2026-12-02",
+   "data_anterior": "2026-12-03",
    "valor_anterior": 13.75,
    "variacao": 0.0
   },
