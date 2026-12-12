@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11T11:37:07+00:00",
+ "atualizado_em": "2026-12-12T11:54:29+00:00",
  "ultimos": [
   {
    "codigo": 1,
@@ -7,11 +7,11 @@
    "descricao": "Dólar comercial (venda), PTAX livre",
    "unidade": "R$/US$",
    "periodicidade": "diaria",
-   "data_ultimo": "2026-12-10",
-   "valor_ultimo": 5.7344,
-   "data_anterior": "2026-12-09",
-   "valor_anterior": 5.6853,
-   "variacao": 0.0491
+   "data_ultimo": "2026-12-11",
+   "valor_ultimo": 5.7407,
+   "data_anterior": "2026-12-10",
+   "valor_anterior": 5.7344,
+   "variacao": 0.0063
   },
   {
    "codigo": 189,
@@ -31,9 +31,9 @@
    "descricao": "Meta da taxa Selic definida pelo Copom",
    "unidade": "% a.a.",
    "periodicidade": "diaria",
-   "data_ultimo": "2026-12-11",
+   "data_ultimo": "2026-12-12",
    "valor_ultimo": 13.75,
-   "data_anterior": "2026-12-10",
+   "data_anterior": "2026-12-11",
    "valor_anterior": 13.75,
    "variacao": 0.0
   },
@@ -43,11 +43,11 @@
    "descricao": "IPCA, variação mensal",
    "unidade": "%",
    "periodicidade": "mensal",
-   "data_ultimo": "2026-10-01",
-   "valor_ultimo": 0.14,
-   "data_anterior": "2026-09-01",
-   "valor_anterior": 0.82,
-   "variacao": -0.68
+   "data_ultimo": "2026-11-01",
+   "valor_ultimo": 0.36,
+   "data_anterior": "2026-10-01",
+   "valor_anterior": 0.14,
+   "variacao": 0.22
   },
   {
    "codigo": 13522,
@@ -55,11 +55,11 @@
    "descricao": "IPCA acumulado em 12 meses",
    "unidade": "%",
    "periodicidade": "mensal",
-   "data_ultimo": "2026-10-01",
-   "valor_ultimo": 4.63,
-   "data_anterior": "2026-09-01",
-   "valor_anterior": 4.58,
-   "variacao": 0.05
+   "data_ultimo": "2026-11-01",
+   "valor_ultimo": 4.82,
+   "data_anterior": "2026-10-01",
+   "valor_anterior": 4.63,
+   "variacao": 0.19
   },
   {
    "codigo": 24364,
@@ -67,11 +67,11 @@
    "descricao": "IBC-Br, índice com ajuste sazonal (2002=100)",
    "unidade": "índice",
    "periodicidade": "mensal",
-   "data_ultimo": "2026-09-01",
-   "valor_ultimo": 109.77734,
-   "data_anterior": "2026-08-01",
-   "valor_anterior": 110.04903,
-   "variacao": -0.2717
+   "data_ultimo": "2026-10-01",
+   "valor_ultimo": 109.94936,
+   "data_anterior": "2026-09-01",
+   "valor_anterior": 109.81718,
+   "variacao": 0.1322
   },
   {
    "codigo": 24369,
@@ -2532,10 +2532,10 @@
    "ipca_12m": 4.44,
    "igpm_mensal": -1.16,
    "desocupacao": 5.3,
-   "ibc_br": 109.91887,
+   "ibc_br": 109.95302,
    "juro_real_ex_post": 9.39,
    "dolar_var_12m": -7.5,
-   "ibc_br_var_12m": 1.3
+   "ibc_br_var_12m": 1.34
   },
   {
    "mes": "2026-08",
@@ -2546,10 +2546,10 @@
    "ipca_12m": 4.22,
    "igpm_mensal": -0.22,
    "desocupacao": 5.3,
-   "ibc_br": 110.04903,
+   "ibc_br": 110.09121,
    "juro_real_ex_post": 9.38,
    "dolar_var_12m": -5.39,
-   "ibc_br_var_12m": 1.15
+   "ibc_br_var_12m": 1.19
   },
   {
    "mes": "2026-09",
@@ -2560,10 +2560,10 @@
    "ipca_12m": 4.58,
    "igpm_mensal": 1.57,
    "desocupacao": 5.2,
-   "ibc_br": 109.77734,
+   "ibc_br": 109.81718,
    "juro_real_ex_post": 8.77,
    "dolar_var_12m": -4.15,
-   "ibc_br_var_12m": 0.86
+   "ibc_br_var_12m": 0.9
   },
   {
    "mes": "2026-10",
@@ -2574,37 +2574,37 @@
    "ipca_12m": 4.63,
    "igpm_mensal": 1.47,
    "desocupacao": 5.1,
-   "ibc_br": null,
+   "ibc_br": 109.94936,
    "juro_real_ex_post": 8.72,
    "dolar_var_12m": -4.76,
-   "ibc_br_var_12m": null
+   "ibc_br_var_12m": 1.05
   },
   {
    "mes": "2026-11",
    "selic_meta": 13.75,
    "dolar_medio": 5.6645,
    "dolar_fim": 5.5501,
-   "ipca_mensal": null,
-   "ipca_12m": null,
+   "ipca_mensal": 0.36,
+   "ipca_12m": 4.82,
    "igpm_mensal": 1.24,
    "desocupacao": null,
    "ibc_br": null,
-   "juro_real_ex_post": null,
+   "juro_real_ex_post": 8.52,
    "dolar_var_12m": 6.06,
    "ibc_br_var_12m": null
   },
   {
    "mes": "2026-12",
    "selic_meta": 13.75,
-   "dolar_medio": 5.6653,
-   "dolar_fim": 5.7344,
+   "dolar_medio": 5.6737,
+   "dolar_fim": 5.7407,
    "ipca_mensal": null,
    "ipca_12m": null,
    "igpm_mensal": null,
    "desocupacao": null,
    "ibc_br": null,
    "juro_real_ex_post": null,
-   "dolar_var_12m": 3.89,
+   "dolar_var_12m": 4.05,
    "ibc_br_var_12m": null
   }
  ],

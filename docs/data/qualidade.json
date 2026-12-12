@@ -6,7 +6,7 @@
    "serie": "selic_meta",
    "teste": "tem_dados",
    "ok": true,
-   "detalhe": "5459 observações"
+   "detalhe": "5460 observações"
   },
   {
    "serie": "selic_meta",
@@ -18,13 +18,13 @@
    "serie": "selic_meta",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-12-11 (0 dias; limite 10)"
+   "detalhe": "último dado em 2026-12-12 (0 dias; limite 10)"
   },
   {
    "serie": "dolar_venda",
    "teste": "tem_dados",
    "ok": true,
-   "detalhe": "3752 observações"
+   "detalhe": "3753 observações"
   },
   {
    "serie": "dolar_venda",
@@ -36,13 +36,13 @@
    "serie": "dolar_venda",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-12-10 (1 dias; limite 10)"
+   "detalhe": "último dado em 2026-12-11 (1 dias; limite 10)"
   },
   {
    "serie": "ipca_mensal",
    "teste": "tem_dados",
    "ok": true,
-   "detalhe": "178 observações"
+   "detalhe": "179 observações"
   },
   {
    "serie": "ipca_mensal",
@@ -54,7 +54,7 @@
    "serie": "ipca_mensal",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-10-01 (71 dias; limite 75)"
+   "detalhe": "último dado em 2026-11-01 (41 dias; limite 75)"
   },
   {
    "serie": "ipca_mensal",
@@ -66,7 +66,7 @@
    "serie": "ipca_12m",
    "teste": "tem_dados",
    "ok": true,
-   "detalhe": "178 observações"
+   "detalhe": "179 observações"
   },
   {
    "serie": "ipca_12m",
@@ -78,7 +78,7 @@
    "serie": "ipca_12m",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-10-01 (71 dias; limite 75)"
+   "detalhe": "último dado em 2026-11-01 (41 dias; limite 75)"
   },
   {
    "serie": "ipca_12m",
@@ -102,7 +102,7 @@
    "serie": "igpm_mensal",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-11-01 (40 dias; limite 75)"
+   "detalhe": "último dado em 2026-11-01 (41 dias; limite 75)"
   },
   {
    "serie": "igpm_mensal",
@@ -126,7 +126,7 @@
    "serie": "desocupacao",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-10-01 (71 dias; limite 120)"
+   "detalhe": "último dado em 2026-10-01 (72 dias; limite 120)"
   },
   {
    "serie": "desocupacao",
@@ -138,7 +138,7 @@
    "serie": "ibc_br",
    "teste": "tem_dados",
    "ok": true,
-   "detalhe": "177 observações"
+   "detalhe": "178 observações"
   },
   {
    "serie": "ibc_br",
@@ -150,7 +150,7 @@
    "serie": "ibc_br",
    "teste": "atualizada",
    "ok": true,
-   "detalhe": "último dado em 2026-09-01 (101 dias; limite 120)"
+   "detalhe": "último dado em 2026-10-01 (72 dias; limite 120)"
   },
   {
    "serie": "ibc_br",
