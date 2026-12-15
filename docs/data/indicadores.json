@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T11:54:29+00:00",
+ "atualizado_em": "2026-12-15T16:03:53+00:00",
  "ultimos": [
   {
    "codigo": 1,
@@ -7,11 +7,11 @@
    "descricao": "Dólar comercial (venda), PTAX livre",
    "unidade": "R$/US$",
    "periodicidade": "diaria",
-   "data_ultimo": "2026-12-11",
-   "valor_ultimo": 5.7407,
-   "data_anterior": "2026-12-10",
-   "valor_anterior": 5.7344,
-   "variacao": 0.0063
+   "data_ultimo": "2026-12-14",
+   "valor_ultimo": 5.7686,
+   "data_anterior": "2026-12-11",
+   "valor_anterior": 5.7407,
+   "variacao": 0.0279
   },
   {
    "codigo": 189,
@@ -31,9 +31,9 @@
    "descricao": "Meta da taxa Selic definida pelo Copom",
    "unidade": "% a.a.",
    "periodicidade": "diaria",
-   "data_ultimo": "2026-12-12",
+   "data_ultimo": "2026-12-15",
    "valor_ultimo": 13.75,
-   "data_anterior": "2026-12-11",
+   "data_anterior": "2026-12-14",
    "valor_anterior": 13.75,
    "variacao": 0.0
   },
@@ -2596,15 +2596,15 @@
   {
    "mes": "2026-12",
    "selic_meta": 13.75,
-   "dolar_medio": 5.6737,
-   "dolar_fim": 5.7407,
+   "dolar_medio": 5.6832,
+   "dolar_fim": 5.7686,
    "ipca_mensal": null,
    "ipca_12m": null,
    "igpm_mensal": null,
    "desocupacao": null,
    "ibc_br": null,
    "juro_real_ex_post": null,
-   "dolar_var_12m": 4.05,
+   "dolar_var_12m": 4.22,
    "ibc_br_var_12m": null
   }
  ],
